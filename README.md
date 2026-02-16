@@ -17,7 +17,7 @@ The dataset `celldata.csv` contains **8,000 observations** with:
 ## Project Structure
 
 ```
-tp5_projet/
+customer-churn-classification/
 ├── M2AI_THUO.ipynb          # Jupyter notebook with full analysis
 ├── celldata.csv              # Dataset
 └── README.md                 # This file
