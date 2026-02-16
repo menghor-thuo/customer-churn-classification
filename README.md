@@ -1,9 +1,7 @@
 # Predict the Churn Rate of a Mobile Phone Operator
 
-**Author:** THUO Menghor
-
-**Institution:** ENSIIE
-
+**Author:** THUO Menghor \
+**Institution:** ENSIIE \
 **Course:** MAL (Machine Learning) Practical Evaluation 2025 - M. Mougeot
 
 ## Objective
